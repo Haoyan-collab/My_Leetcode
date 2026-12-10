@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1396-design-underground-system](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1396-design-underground-system/) | Medium |
 | [1400-construct-k-palindrome-strings](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1400-construct-k-palindrome-strings/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [1898-maximum-number-of-removable-characters](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1898-maximum-number-of-removable-characters/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1760-minimum-limit-of-balls-in-a-bag/) | Medium |
 | [1861-rotating-the-box](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
+| [1898-maximum-number-of-removable-characters](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1898-maximum-number-of-removable-characters/) | Medium |
 | [2043-simple-bank-system](https://github.com/Haoyan-collab/My_Leetcode/tree/main/2043-simple-bank-system/) | Medium |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Haoyan-collab/My_Leetcode/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Haoyan-collab/My_Leetcode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
@@ -353,6 +355,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0986-interval-list-intersections](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0986-interval-list-intersections/) | Medium |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1471-the-k-strongest-values-in-an-array/) | Medium |
 | [1861-rotating-the-box](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1861-rotating-the-box/) | Medium |
+| [1898-maximum-number-of-removable-characters](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1898-maximum-number-of-removable-characters/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -422,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1552-magnetic-force-between-two-balls](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1760-minimum-limit-of-balls-in-a-bag/) | Medium |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
+| [1898-maximum-number-of-removable-characters](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1898-maximum-number-of-removable-characters/) | Medium |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Haoyan-collab/My_Leetcode/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Haoyan-collab/My_Leetcode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Prefix Sum
