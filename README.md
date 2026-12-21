@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0621-task-scheduler](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0649-dota2-senate](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0649-dota2-senate/) | Medium |
+| [0670-maximum-swap](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0670-maximum-swap/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0763-partition-labels](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0763-partition-labels/) | Medium |
 | [0767-reorganize-string](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0767-reorganize-string/) | Medium |
@@ -325,6 +326,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0150-evaluate-reverse-polish-notation](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0670-maximum-swap](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0670-maximum-swap/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1432-max-difference-you-can-get-from-changing-an-integer](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1432-max-difference-you-can-get-from-changing-an-integer/) | Medium |
