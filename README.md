@@ -153,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
+| [1014-best-sightseeing-pair](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1014-best-sightseeing-pair/) | Medium |
 | [1029-two-city-scheduling](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1029-two-city-scheduling/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -491,6 +492,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0983-minimum-cost-for-tickets](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
+| [1014-best-sightseeing-pair](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1014-best-sightseeing-pair/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1162-as-far-from-land-as-possible/) | Medium |
