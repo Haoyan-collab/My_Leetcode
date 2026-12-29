@@ -211,6 +211,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0841-keys-and-rooms](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0934-shortest-bridge](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0934-shortest-bridge/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 ## Breadth-First Search
@@ -250,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1162-as-far-from-land-as-possible/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -670,6 +672,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0721-accounts-merge/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -710,6 +713,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0802-find-eventual-safe-states](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
