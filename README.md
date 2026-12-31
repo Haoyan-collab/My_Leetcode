@@ -215,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0934-shortest-bridge](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0934-shortest-bridge/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 ## Breadth-First Search
@@ -648,6 +649,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0919-complete-binary-tree-inserter](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -671,6 +673,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0919-complete-binary-tree-inserter](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0919-complete-binary-tree-inserter/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Haoyan-collab/My_Leetcode/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
